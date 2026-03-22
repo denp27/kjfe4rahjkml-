@@ -1,0 +1,20 @@
+{
+  "API": {
+    "url": "http://docs.lunovr.ru/api/buyStars",
+    "token": "bcb6725f-779c-4248-8237-ead29ea1f558",
+    "ping_url": "https://docs.lunovr.ru/api/ping"
+  },
+  "BOT": {
+    "enabled": 1,
+    "bot_token": "8770184060:AAEuMR61fOkg8SblRI0Q4YCgT6GYRYR4spQ"
+  },
+  "FUNPAY": {
+    "golden_key": "hziafdvkcn85iojgfp7sy2ihvis3tqnn"
+  },
+  "SETTINGS": {
+    "db_path": "db.json",
+    "request_timeout": 10,
+    "order_check_interval": 10,
+    "admin_telegram_id": 8429942952
+  }
+}
